@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T04:56:00Z",
+  "title": "Design System: Atlas Reach",
+  "extensions": {
+    "colorMeta": {
+      "chartreuse-cta": {
+        "role": "primary",
+        "displayName": "Chartreuse CTA",
+        "canonical": "#85ad4a",
+        "tonalRamp": [
+          "oklch(20% 0.04 128)",
+          "oklch(30% 0.08 128)",
+          "oklch(42% 0.11 128)",
+          "oklch(54% 0.13 128)",
+          "oklch(68% 0.14 128)",
+          "oklch(78% 0.13 128)",
+          "oklch(88% 0.09 128)",
+          "oklch(95% 0.04 128)"
+        ]
+      },
+      "phosphor-bright": {
+        "role": "primary",
+        "displayName": "Phosphor Bright",
+        "canonical": "#9cc464",
+        "tonalRamp": [
+          "oklch(20% 0.04 126)",
+          "oklch(32% 0.08 126)",
+          "oklch(44% 0.11 126)",
+          "oklch(58% 0.13 126)",
+          "oklch(75% 0.14 126)",
+          "oklch(83% 0.12 126)",
+          "oklch(90% 0.08 126)",
+          "oklch(96% 0.03 126)"
+        ]
+      },
+      "phosphor-peak": {
+        "role": "primary",
+        "displayName": "Phosphor Peak",
+        "canonical": "#d8f0a8",
+        "tonalRamp": [
+          "oklch(20% 0.03 121)",
+          "oklch(34% 0.06 121)",
+          "oklch(48% 0.08 121)",
+          "oklch(62% 0.10 121)",
+          "oklch(76% 0.11 121)",
+          "oklch(86% 0.10 121)",
+          "oklch(92% 0.09 121)",
+          "oklch(97% 0.04 121)"
+        ]
+      },
+      "phosphor-arc": {
+        "role": "primary",
+        "displayName": "Phosphor Arc",
+        "canonical": "#a4ea63",
+        "tonalRamp": [
+          "oklch(20% 0.05 130)",
+          "oklch(32% 0.10 130)",
+          "oklch(46% 0.14 130)",
+          "oklch(60% 0.17 130)",
+          "oklch(74% 0.18 130)",
+          "oklch(84% 0.18 130)",
+          "oklch(91% 0.12 130)",
+          "oklch(96% 0.05 130)"
+        ]
+      },
+      "phosphor-coast": {
+        "role": "primary",
+        "displayName": "Phosphor Coast",
+        "canonical": "#a4d662",
+        "tonalRamp": [
+          "oklch(20% 0.04 127)",
+          "oklch(32% 0.09 127)",
+          "oklch(45% 0.12 127)",
+          "oklch(58% 0.15 127)",
+          "oklch(72% 0.16 127)",
+          "oklch(81% 0.15 127)",
+          "oklch(90% 0.10 127)",
+          "oklch(96% 0.04 127)"
+        ]
+      },
+      "obsidian-void": {
+        "role": "neutral",
+        "displayName": "Obsidian Void",
+        "canonical": "#080908",
+        "tonalRamp": [
+          "oklch(14% 0.005 130)",
+          "oklch(22% 0.006 130)",
+          "oklch(34% 0.006 130)",
+          "oklch(48% 0.006 130)",
+          "oklch(62% 0.006 130)",
+          "oklch(76% 0.005 130)",
+          "oklch(88% 0.004 130)",
+          "oklch(95% 0.002 130)"
+        ]
+      },
+      "panel-surface": {
+        "role": "neutral",
+        "displayName": "Panel Surface",
+        "canonical": "#0a0c09",
+        "tonalRamp": [
+          "oklch(15% 0.008 130)",
+          "oklch(24% 0.010 130)",
+          "oklch(36% 0.010 130)",
+          "oklch(50% 0.010 130)",
+          "oklch(64% 0.009 130)",
+          "oklch(78% 0.008 130)",
+          "oklch(89% 0.006 130)",
+          "oklch(95% 0.003 130)"
+        ]
+      },
+      "cta-obsidian-ink": {
+        "role": "neutral",
+        "displayName": "CTA Obsidian Ink",
+        "canonical": "#080a08",
+        "tonalRamp": [
+          "oklch(14% 0.006 130)",
+          "oklch(23% 0.007 130)",
+          "oklch(35% 0.007 130)",
+          "oklch(49% 0.007 130)",
+          "oklch(63% 0.007 130)",
+          "oklch(77% 0.006 130)",
+          "oklch(88% 0.004 130)",
+          "oklch(95% 0.002 130)"
+        ]
+      },
+      "sage-ink": {
+        "role": "neutral",
+        "displayName": "Sage Ink",
+        "canonical": "#95a985",
+        "tonalRamp": [
+          "oklch(18% 0.02 128)",
+          "oklch(30% 0.03 128)",
+          "oklch(42% 0.04 128)",
+          "oklch(56% 0.05 128)",
+          "oklch(70% 0.05 128)",
+          "oklch(80% 0.04 128)",
+          "oklch(89% 0.03 128)",
+          "oklch(95% 0.01 128)"
+        ]
+      },
+      "moss-readout": {
+        "role": "neutral",
+        "displayName": "Moss Readout",
+        "canonical": "#6f8a4e",
+        "tonalRamp": [
+          "oklch(18% 0.03 128)",
+          "oklch(29% 0.05 128)",
+          "oklch(41% 0.07 128)",
+          "oklch(58% 0.08 128)",
+          "oklch(69% 0.08 128)",
+          "oklch(80% 0.06 128)",
+          "oklch(89% 0.04 128)",
+          "oklch(95% 0.02 128)"
+        ]
+      },
+      "moss-key": {
+        "role": "neutral",
+        "displayName": "Moss Key",
+        "canonical": "#7c9a59",
+        "tonalRamp": [
+          "oklch(18% 0.03 127)",
+          "oklch(30% 0.05 127)",
+          "oklch(43% 0.07 127)",
+          "oklch(63% 0.08 127)",
+          "oklch(73% 0.08 127)",
+          "oklch(82% 0.06 127)",
+          "oklch(90% 0.04 127)",
+          "oklch(96% 0.02 127)"
+        ]
+      },
+      "hairline-rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#2b3b1a",
+        "tonalRamp": [
+          "oklch(16% 0.03 127)",
+          "oklch(25% 0.05 127)",
+          "oklch(33% 0.06 127)",
+          "oklch(46% 0.06 127)",
+          "oklch(60% 0.05 127)",
+          "oklch(74% 0.04 127)",
+          "oklch(86% 0.03 127)",
+          "oklch(94% 0.01 127)"
+        ]
+      },
+      "control-rule": {
+        "role": "neutral",
+        "displayName": "Control Rule",
+        "canonical": "#3f4d2f",
+        "tonalRamp": [
+          "oklch(17% 0.02 126)",
+          "oklch(28% 0.04 126)",
+          "oklch(39% 0.05 126)",
+          "oklch(52% 0.05 126)",
+          "oklch(65% 0.04 126)",
+          "oklch(78% 0.03 126)",
+          "oklch(88% 0.02 126)",
+          "oklch(95% 0.01 126)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Wordmark",
+        "purpose": "Dot-matrix canvas rendering of ATLAS REACH title mark inside header bar."
+      },
+      "headline": {
+        "displayName": "Panel Headline",
+        "purpose": "Uppercase ::: prefixed headings for Dossier, Instruments, Route Log, and Gazetteer panels."
+      },
+      "title": {
+        "displayName": "Instrument Control Title",
+        "purpose": "Hero omnibox input, projection switch, waypoint rail cells, and bottom telemetry ticker."
+      },
+      "body": {
+        "displayName": "Data & Gazetteer Body",
+        "purpose": "Coordinate values, autocomplete results, and single-sentence geodesic brief notes."
+      },
+      "label": {
+        "displayName": "Metadata & Control Label",
+        "purpose": "Field keys, shortcut legend, map callout coordinates, region filter tabs, and action buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dom-flat",
+        "value": "none",
+        "purpose": "All DOM panels, header bars, buttons, and inputs remain shadowless and rely on 1px hairline rules."
+      },
+      {
+        "name": "arc-phosphor-bloom",
+        "value": "0 0 10px rgba(150, 200, 76, 0.72)",
+        "purpose": "Canvas 2D shadowBlur (10px) applied solely to the active great-circle vector trajectory."
+      },
+      {
+        "name": "callout-void-halo",
+        "value": "0 0 7px #080908, 0 0 4px #080908, 1px 1px 2px #080908, -1px -1px 2px #080908",
+        "purpose": "Dark void text-shadow halo keeping transparent map coordinate callouts readable over ASCII land glyphs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "fly-to-cubic-out",
+        "value": "760ms cubic-out (1 - Math.pow(1 - t, 3))",
+        "purpose": "Animated camera center and zoom interpolation across flat and 3D globe projections."
+      },
+      {
+        "name": "waypoint-cell-hover",
+        "value": "140ms ease",
+        "purpose": "Smooth background, border, and phosphor ink transition on quick-jump waypoint cells."
+      },
+      {
+        "name": "ledger-row-hover",
+        "value": "120ms ease",
+        "purpose": "Background highlight transition on global gazetteer ledger rows."
+      },
+      {
+        "name": "reduced-motion-guard",
+        "value": "0.01ms !important",
+        "purpose": "Disables transitions and snaps flyToLocation instantaneously under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-stack",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Stippled chartreuse primary header trigger for [RANDOM JUMP] teleportation.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">[RANDOM JUMP]</button>",
+      "css": ".ds-btn-primary { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); font-variant-numeric: tabular-nums; cursor: pointer; border: 1px solid #88b548; border-radius: 3px; background-color: var(--cta-surface, #85ad4a); background-image: radial-gradient(rgba(30, 44, 14, 0.22) 1px, transparent 1px); background-size: 3px 3px; color: var(--cta-ink, #080a08); font-size: 16px; font-weight: 700; letter-spacing: 0.01em; text-transform: uppercase; padding: 8px 14px; white-space: nowrap; } .ds-btn-primary:hover { background-color: #97c356; } .ds-btn-primary:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Instrument Toggle Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Square hairline-outlined toggle and filter tab supporting stippled active selection.",
+      "html": "<div style=\"display:flex;gap:6px;\"><button type=\"button\" class=\"ds-btn-toggle is-on\">[LUMINANCE]</button><button type=\"button\" class=\"ds-btn-toggle\">[DENSITY]</button></div>",
+      "css": ".ds-btn-toggle { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); background: transparent; border: 1px solid var(--rule-control, #3f4d2f); border-radius: 0; padding: 6px 10px; cursor: pointer; font-size: 13px; letter-spacing: 0.04em; color: var(--ink-primary, #95a985); text-transform: uppercase; } .ds-btn-toggle:hover { border-color: var(--ink-bright, #9cc464); color: var(--ink-peak, #d8f0a8); } .ds-btn-toggle.is-on { background-color: var(--cta-surface, #85ad4a); background-image: radial-gradient(rgba(22, 34, 10, 0.24) 1px, transparent 1px); background-size: 3px 3px; border-color: var(--cta-surface, #85ad4a); color: var(--cta-ink, #080a08); font-weight: 700; } .ds-btn-toggle:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Omnibox Command Input",
+      "kind": "input",
+      "refersTo": "input-omnibox",
+      "description": "Command-prompt destination input accepting place names or raw lat, lng coordinates.",
+      "html": "<form class=\"ds-omnibox\" onsubmit=\"return false\"><span class=\"ds-omnibox-prompt\">&gt; goto</span><input type=\"text\" class=\"ds-omnibox-field\" value=\"Santiago / -33.4489, -70.6693\" placeholder=\"City, landmark, or lat, lng\" aria-label=\"Search destination\" /></form>",
+      "css": ".ds-omnibox { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); font-variant-numeric: tabular-nums; display: flex; align-items: center; border: 1px solid var(--rule-control, #3f4d2f); border-radius: 0; background: #090b08; padding: 8px 14px; gap: 8px; } .ds-omnibox-prompt { color: var(--ink-primary, #95a985); font-size: 16px; white-space: nowrap; } .ds-omnibox-field { width: 100%; min-width: 0; font-family: inherit; background: transparent; border: 0; outline: none; caret-color: var(--ink-bright, #9cc464); color: var(--ink-primary, #95a985); font-size: 16px; line-height: 1.1; letter-spacing: 0.01em; } .ds-omnibox-field::placeholder { color: rgba(149, 169, 133, 0.56); } .ds-omnibox-field:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Projection Bracket Switch",
+      "kind": "nav",
+      "refersTo": "button-secondary",
+      "description": "Inline bracketed header control toggling between 3D Globe and Flat Equirectangular projection.",
+      "html": "<div class=\"ds-proj-switch\"><span class=\"ds-proj-prefix\">PROJECTION</span><span>[<button type=\"button\" class=\"ds-proj-btn\">GLOBE</button><span class=\"ds-proj-sep\">|</span><button type=\"button\" class=\"ds-proj-btn is-selected\">FLAT</button>]</span></div>",
+      "css": ".ds-proj-switch { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); display: inline-flex; align-items: center; gap: 7px; padding: 10px 16px; border-left: 1px solid var(--rule-hairline, #2b3b1a); border-right: 1px solid var(--rule-hairline, #2b3b1a); background: #090908; color: var(--ink-primary, #95a985); font-size: 16px; letter-spacing: -0.02em; white-space: nowrap; } .ds-proj-prefix, .ds-proj-sep { color: var(--ink-mid, #6f8a4e); } .ds-proj-sep { margin: 0 7px; } .ds-proj-btn { font-family: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; font-size: inherit; letter-spacing: -0.025em; color: var(--ink-primary, #95a985); text-transform: uppercase; } .ds-proj-btn:hover { color: var(--ink-peak, #d8f0a8); } .ds-proj-btn.is-selected { text-decoration: underline; text-underline-offset: 4px; color: var(--ink-peak, #d8f0a8); } .ds-proj-btn:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Waypoint Rail Cell",
+      "kind": "card",
+      "refersTo": "waypoint-cell",
+      "description": "Dotted-bordered right rail cell triggering instant great-circle teleportation to featured poles.",
+      "html": "<button type=\"button\" class=\"ds-waypoint-cell is-active\">TOKYO</button>",
+      "css": ".ds-waypoint-cell { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); width: 120px; height: 96px; background: #090b09; border: 1px dotted #586a46; border-radius: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-transform: uppercase; letter-spacing: 0.01em; font-size: 16px; color: var(--ink-primary, #95a985); transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; } .ds-waypoint-cell:hover, .ds-waypoint-cell.is-active { border-color: var(--ink-bright, #9cc464); background: rgba(133, 173, 74, 0.14); color: var(--ink-peak, #d8f0a8); } .ds-waypoint-cell:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Telemetry Waypoint Chip",
+      "kind": "chip",
+      "refersTo": "chip-waypoint",
+      "description": "Chronological route leg button showing numbered stop and leg distance in kilometers.",
+      "html": "<button type=\"button\" class=\"ds-chip-waypoint is-latest\"><span>#02 SANTIAGO</span><span class=\"ds-stop-meta\">+11,673 KM</span></button>",
+      "css": ".ds-chip-waypoint { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; gap: 10px; background: var(--bg-void, #080908); border: 1px solid var(--rule-control, #3f4d2f); border-radius: 0; padding: 8px 12px; cursor: pointer; font-size: 13px; letter-spacing: 0.04em; color: var(--ink-primary, #95a985); text-transform: uppercase; } .ds-chip-waypoint:hover, .ds-chip-waypoint.is-latest { border-color: var(--ink-bright, #9cc464); color: var(--ink-peak, #d8f0a8); } .ds-stop-meta { color: #7c9a59; font-size: 12px; } .ds-chip-waypoint:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Instrument Dossier Panel",
+      "kind": "card",
+      "refersTo": "panel-instrument",
+      "description": "Recessed hairline container displaying active destination geodesic readouts and ASCII arc meter.",
+      "html": "<div class=\"ds-panel-instrument\"><div class=\"ds-panel-head\"><h3 class=\"ds-panel-title\">::: ACTIVE DESTINATION DOSSIER</h3><span class=\"ds-zoom\">SCALE Z1.0</span></div><div class=\"ds-cell-key\">GREAT-CIRCLE ARC</div><div class=\"ds-cell-val\">11,673 KM / 7,253 MI · BEARING 235° SW</div><div class=\"ds-arc-meter\">[|||||||||.......] 11,673 / 20,037 KM MAX</div></div>",
+      "css": ".ds-panel-instrument { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); font-variant-numeric: tabular-nums; border: 1px solid var(--rule-hairline, #2b3b1a); border-radius: 0; background: var(--bg-panel, #0a0c09); padding: 20px; color: var(--ink-primary, #95a985); } .ds-panel-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--rule-hairline, #2b3b1a); margin-bottom: 16px; } .ds-panel-title { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-bright, #9cc464); text-transform: uppercase; } .ds-zoom { font-size: 14px; color: var(--ink-bright, #9cc464); letter-spacing: 0.06em; } .ds-cell-key { font-size: 12px; letter-spacing: 0.08em; color: #7c9a59; text-transform: uppercase; margin-bottom: 4px; } .ds-cell-val { font-size: 15px; color: var(--ink-primary, #95a985); } .ds-arc-meter { margin-top: 3px; font-size: 12px; letter-spacing: 0.04em; color: var(--ink-bright, #9cc464); }"
+    },
+    {
+      "name": "Gazetteer Ledger Row",
+      "kind": "card",
+      "refersTo": "ledger-row",
+      "description": "4-column tabular index row jumping the map to any bundled global destination.",
+      "html": "<button type=\"button\" class=\"ds-ledger-row is-active\"><span class=\"ds-entry-name\">&gt; SANTIAGO</span><span class=\"ds-entry-region\">Chile</span><span class=\"ds-entry-coords\">33.45° S, 70.67° W</span><span class=\"ds-entry-note\">Andean basin capital framed by high cordillera ridges.</span></button>",
+      "css": ".ds-ledger-row { font-family: var(--font-mono, \"Ubuntu Mono\", monospace); font-variant-numeric: tabular-nums; width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid rgba(43, 59, 26, 0.72); border-radius: 0; padding: 10px 10px; cursor: pointer; display: grid; grid-template-columns: minmax(120px, 1.15fr) minmax(90px, 0.8fr) minmax(130px, 0.9fr) 2fr; align-items: baseline; gap: 12px; transition: background-color 120ms ease; } .ds-ledger-row:hover, .ds-ledger-row.is-active { background: rgba(133, 173, 74, 0.11); border-bottom-color: var(--ink-bright, #9cc464); } .ds-entry-name { font-size: 14px; font-weight: 700; color: var(--ink-peak, #d8f0a8); letter-spacing: 0.03em; text-transform: uppercase; } .ds-entry-region { font-size: 13px; color: #7c9a59; } .ds-entry-coords { font-size: 13px; color: var(--ink-bright, #9cc464); } .ds-entry-note { font-size: 13px; line-height: 1.38; color: var(--ink-primary, #95a985); } .ds-ledger-row:focus-visible { outline: 2px solid var(--ink-peak, #d8f0a8); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Phosphor Geodesic Instrument",
+    "overview": "Atlas Reach is a monochromatic phosphor cartographic terminal built with custom CSS properties (`src/styles/main.css`), bundled local `Ubuntu Mono` webfont faces, and a real-time HTML5 Canvas ASCII earth renderer (`src/map/AsciiEarthCanvas.tsx`). Instead of wrapping third-party slippy tiles inside consumer white cards or glossy sci-fi HUD chrome, typography density itself renders continents, relief, borders, and oceans across a dark obsidian frame divided by crisp 1px orthogonal hairlines.\n\nEvery surface in the shipped interface prioritizes direct spatial utility over marketing ornamentation: the omnibox command bar, projection toggle, primary jump action, waypoint rail, and geodesic telemetry strip surround the uninterrupted world canvas from the first frame, transitioning cleanly into a below-the-fold dossier, renderer instrument deck, route log, and filterable gazetteer ledger. No Tailwind CSS, MapLibre GL JS, or external icon font packs are loaded; all vector geometry, brackets, stipples, and dot-matrix marks are native CSS and 2D Canvas.",
+    "keyCharacteristics": [
+      "Monochromatic obsidian canvas paired with a single chartreuse-phosphor luminance ramp across DOM controls and 2D Canvas terrain glyphs.",
+      "Orthogonal 1px hairline grid partitioning separating header controls, live ASCII map stage, right waypoint rail, and bottom telemetry ticker.",
+      "Unmixed `Ubuntu Mono` typography with global `tabular-nums` alignment across coordinates, bearings, distances, and ledger columns.",
+      "Flat-by-default DOM containers accented only by a subtle 3px radial stipple fill on primary/selected controls and a single phosphor glow on the live great-circle arc."
+    ],
+    "rules": [
+      {
+        "name": "The Single-Phosphor Ramp Rule",
+        "body": "Never introduce warm amber, cyan, crimson, or pure white `#ffffff` into UI surfaces or telemetry; express every hierarchy step—from muted ocean dust to peak destination crosshairs—solely by stepping luminance within the `#080908` to `#d8f0a8` green-olive phosphor spectrum.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stippled Signal CTA Rule",
+        "body": "Active mode toggles and the primary `[RANDOM JUMP]` CTA distinguish themselves via an `#85ad4a` chartreuse surface overlaid with a fine 3px radial dot stipple (`rgba(30, 44, 14, 0.22)` / `rgba(22, 34, 10, 0.24)`) and `#080a08` dark uppercase ink rather than rounded pill fills or drop shadows.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Monospace Everywhere Rule",
+        "body": "Enforce `font-family: var(--font-mono)` and `font-variant-numeric: tabular-nums` on `html, body` with `inherit` on all buttons and inputs so live coordinates, bearings, and zoom levels align vertically column-for-column.",
+        "section": "typography"
+      },
+      {
+        "name": "The ASCII-Cell Canvas Wordmark Rule",
+        "body": "Render the `ATLAS REACH` primary title mark as a quantized phosphor dot-matrix raster (`BrandTitleMark.tsx`) rather than plain DOM text or a static image file, keeping the typographic texture cohesive with the ASCII earth canvas while preserving semantic `<h1>` and `.sr-only` accessibility.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Partition Rule",
+        "body": "Separate adjacent instrument zones and controls with crisp 1px `#2b3b1a` or `#3f4d2f` borders and subtle surface tone steps rather than `box-shadow` elevation or translucent blurred cards.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Trajectory-Only Bloom Rule",
+        "body": "Reserve luminous phosphor glow exclusively for the active Canvas great-circle vector arc and dark `#080908` contrast halos for floating map coordinates; never apply outer glow shadows to DOM buttons, headers, or panels.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do enforce `\"Ubuntu Mono\"` with `font-variant-numeric: tabular-nums` and `0px` square geometry across all instrument panels, inputs, chips, and ledger rows, reserving `3px` rounding solely for `[RANDOM JUMP]`.",
+      "Do step all interface contrast strictly inside the `#080908`–`#d8f0a8` phosphor green spectrum, pairing `#85ad4a` stippled active surfaces only with `#080a08` dark ink.",
+      "Do convey containment through `1px` `#2b3b1a` and `#3f4d2f` orthogonal hairlines while keeping DOM panels flat (`box-shadow: none`) and reserving `10px` phosphor bloom exclusively for the Canvas great-circle arc.",
+      "Do preserve keyboard accessibility (`2px solid #d8f0a8` `:focus-visible` rings, `/` omnibox focus, `G` projection flip, `R` random jump) and honor `@media (prefers-reduced-motion: reduce)` across both CSS transitions and JS `flyToLocation` interpolation."
+    ],
+    "donts": [
+      "Don't introduce light cards, consumer slippy-map tiles, rounded pill badges, glassmorphic blur layers, or external icon libraries (`lucide-react` / icon fonts) anywhere in the interface.",
+      "Don't place multi-pixel drop shadows on DOM buttons, headers, or cards, or break the monochromatic palette with off-hue warning colors or pure `#ffffff` text.",
+      "Don't trap the map behind onboarding modals, hero marketing prose, or SaaS navigation headers—the live interactive Earth canvas must lead immediately in the first viewport."
+    ]
+  }
+}
